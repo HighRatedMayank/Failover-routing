@@ -3,21 +3,6 @@
 import paho.mqtt.client as mqtt
 import base64, json, io, os, subprocess, re, ssl, time, datetime
 
-# ----------------------------------------------------------
-#  Prerequisites
-# ----------------------------------------------------------
-# run "pip3 install paho-mqtt"
-# run "apt-get install nmap"
-# add "primary" and "secondary" into /etc/iproute2/rt_tables
-# run "ip route add table primary 0.0.0.0/0 via x.x.x.x" and fill in your primary gateway ip
-# copy over every other route from table main into primary
-# run "ip route add table secondary 0.0.0.0/0 via x.x.x.x" and fill in your secondary gateway ip
-# copy over every other route from table main into primary
-#
-# ----------------------------------------------------------
-#  SETTINGS
-# ----------------------------------------------------------
-
 DEBUG = False
 
 pingInterval = 15                                   # Interval to pause between ping attempts
